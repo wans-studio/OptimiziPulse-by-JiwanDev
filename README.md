@@ -1,0 +1,79 @@
+# OptimiziPulse — by JiwanDev (`v1.0.0`)
+
+**Utilitas performa Windows lokal (100% offline) untuk optimasi FPS emulator Android, stabilitas ping jaringan, dan tuning sistem Windows — dirancang dengan antarmuka Gamer HUD gelap berpresisi tinggi.**
+
+> **Status Rilis & Arsitektur**
+> - **Versi Aktif Saat Ini (`v1.0.0`):** Dibangun dengan **C# (.NET 8 WPF)** + modul native **C++ (`UncapEngine.dll`)**.
+> - **Dalam Pengembangan:** **Versi Rust** sedang dalam proses pengerjaan (*in progress*) untuk efisiensi memori dan pemindaian proses yang lebih cepat.
+
+---
+
+## Unduh Aplikasi
+
+File rilis siap pakai (`.zip` / `.exe`) tersedia secara manual pada tab **[Releases](https://github.com/wans-studio/OptimiziPulse-by-JiwanDev/releases)** di repositori ini.
+
+**Persyaratan Sistem:**
+- Windows 10 / Windows 11 (64-bit)
+- `.NET 8 Desktop Runtime` (jika menggunakan build non-self-contained)
+- Hak akses **Administrator** disarankan agar fitur *Power Plan*, *QoS Network Limiter*, dan *Emulator Boost* berjalan penuh
+
+---
+
+## Fitur Utama
+
+### 1. Ringkasan (`Overview`) & 4 Mode Optimasi
+- **Boost Cepat (`Mulai optimasi` / `Pulihkan`):** Menjalankan atau mengembalikan 5 tahap optimasi sekaligus dalam satu klik.
+- **4 Mode Optimasi:**
+  - **Hemat (`Saver`)** — Mengaktifkan *Power Saver* Windows dan melepas kunci timer cepat agar baterai awet & PC lebih adem.
+  - **Seimbang (`Balanced`)** — Mode harian stabil dengan timer respons `1.0 ms`.
+  - **Performa (`Performance`)** — *Ultimate Performance* power plan, timer `0.5 ms`, prioritas emulator `AboveNormal`, dan Windows Game Mode aktif.
+  - **Mode AI (`AI Mode`)** — Memantau status emulator serta beban `CPU` & `GPU` tiap ~5 detik lalu menyesuaikan mode secara otomatis.
+- **Beban Sistem Live:** Menampilkan metrik real-time `CPU`, `GPU`, `RAM`, `DISK`, `PING (ms)`, `NET (↓ Down / ↑ Up)`, serta grafik aktivitas 60 detik.
+
+### 2. Emulator (`BlueStacks 5` & `MSI App Player 5`)
+- **Deteksi Otomatis:** Mendeteksi proses `HD-Player.exe` dan direktori instalasi BlueStacks 5 / MSI App Player 5.
+- **Jalankan Boosted:** Meluncurkan emulator langsung pada prioritas CPU `AboveNormal`.
+- **Boost Prioritas & Uncap FPS:** Meningkatkan prioritas proses, mengaktifkan konfigurasi high-FPS (`max_fps=240`, `vsync=0` pada `bluestacks.conf` dengan cadangan `.bak`), memuat `UncapEngine.dll`, serta mengaktifkan skema daya maksimal.
+- **Bersihkan Cache:** Menghapus folder `qmlcache` sementara tanpa menghapus game atau data akun.
+- **Cek Driver (Read-Only):** Memverifikasi versi, SHA-256, dan tanda tangan digital driver resmi emulator tanpa memodifikasi driver bawaan.
+
+### 3. Fokus Jaringan (`Network` — All-In Internet 1 Aplikasi)
+- **Fokus 1 Aplikasi (`DSCP 46`):** Memberi prioritas paket jaringan ke satu game atau aplikasi target (misalnya `HD-Player.exe`) lewat Windows QoS `ActiveStore`.
+- **Batas Kecepatan Latar Belakang:** Membatasi kecepatan upload aplikasi lain (`64 kbps` – `10 Mbps` dengan preset `128k`, `512k`, `1M`, `2M`, `5M`). Proses inti sistem Windows otomatis dilindungi, dan aplikasi tertentu (seperti Discord) dapat dikecualikan.
+- **Pulihkan Instan:** Satu klik `Pulihkan semua` menghapus seluruh aturan pembatasan QoS.
+
+### 4. Sistem (`System Tuning`)
+- **Mode Daya:** Aktivasi *Ultimate Performance* power plan dengan pemulihan ke GUID awal.
+- **Timer Respons (`NtSetTimerResolution`):** Mengatur resolusi timer Windows (`0.5 – 2.0 ms`) selama aplikasi berjalan dan otomatis reset saat aplikasi ditutup.
+- **Mode Gaming Windows:** Menonaktifkan perekaman latar Game Bar / DVR dan mengaktifkan Windows Game Mode (`HKCU`) dengan cadangan otomatis yang bisa dikembalikan kapan saja.
+
+### 5. Diagnostik, Pengaturan, Bahasa `EN | ID` & Panduan
+- **Bahasa Ganda Live (`EN | ID`):** Beralih antara Bahasa Inggris dan Bahasa Indonesia secara instan tanpa restart.
+- **Diagnostik:** Spesifikasi perangkat, verifikasi integritas SHA-256, pemindaian proses read-only, log aktivitas harian, dan salin laporan.
+- **Tab `Tentang` & `Panduan`:** Informasi portofolio pengembang dan panduan lengkap langkah demi langkah untuk pemula.
+
+---
+
+## Model Keamanan & Privasi
+
+- **100% Lokal & Offline:** Tidak ada akun, tidak ada pelacakan/telemetri, dan tidak ada kunci lisensi.
+- **Aman & Dapat Dikembalikan (*Reversible*):** Nilai awal Windows dicadangkan sebelum diubah; aturan QoS jaringan hanya aktif selama sesi berjalan dan otomatis bersih saat PC restart.
+- **Tanpa Modifikasi Driver Kernel:** Driver resmi BlueStacks/MSI dibiarkan asli (hanya diperiksa secara *read-only*).
+
+---
+
+## Pengembang & Dukungan
+
+Dikembangkan oleh **JiwanDev** (`@jiwandev21`).
+
+- **Website & Portofolio:** [jiwandev.my.id](https://jiwandev.my.id)
+- **Dukung Pengembangan (SociaBuzz):** [sociabuzz.com/jiwanff/tribe](https://sociabuzz.com/jiwanff/tribe)
+- **GitHub:** [github.com/wans-studio](https://github.com/wans-studio)
+- **Instagram:** [@jiwanff0921](https://www.instagram.com/jiwanff0921?avpt=NjRlNW9lOWE5azdq)
+
+---
+
+## Lisensi
+
+Dirilis di bawah lisensi **MIT License** — Copyright (c) 2026 **JiwanDev**.
+Edisi komunitas gratis. *BlueStacks dan MSI App Player adalah merek dagang milik pemiliknya masing-masing.*
