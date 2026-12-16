@@ -10,11 +10,10 @@
 
 ## Unduh Aplikasi
 
-File rilis siap pakai (`.zip` / `.exe`) tersedia secara manual pada tab **[Releases](https://github.com/wans-studio/OptimiziPulse-by-JiwanDev/releases)** di repositori ini.
+Unduh **1 file siap pakai** (`OptimiziPulse-v1.0.0-win-x64.exe`) pada tab **[Releases](https://github.com/wans-studio/OptimiziPulse-by-JiwanDev/releases)** di repositori ini — langsung klik & jalankan tanpa perlu ekstrak `.zip` atau instal `.NET 8 Runtime`.
 
 **Persyaratan Sistem:**
 - Windows 10 / Windows 11 (64-bit)
-- `.NET 8 Desktop Runtime` (jika menggunakan build non-self-contained)
 - Hak akses **Administrator** disarankan agar fitur *Power Plan*, *QoS Network Limiter*, dan *Emulator Boost* berjalan penuh
 
 ---
