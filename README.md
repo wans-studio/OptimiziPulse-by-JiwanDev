@@ -3,8 +3,29 @@
 **Utilitas performa Windows lokal (100% offline) untuk optimasi FPS emulator Android, stabilitas ping jaringan, dan tuning sistem Windows — dirancang dengan antarmuka Gamer HUD gelap berpresisi tinggi.**
 
 > **Status Rilis & Arsitektur**
-> - **Versi Aktif Saat Ini (`v1.0.0`):** Dibangun dengan **C# (.NET 8 WPF)** + modul native **C++ (`UncapEngine.dll`)**.
+> - **Rilis Aktif Saat Ini (`v1.0.0`):** Dibangun dengan **C# (.NET 8 WPF)** + modul native **C++ (`UncapEngine.dll`)**.
 > - **Dalam Pengembangan:** **Versi Rust** sedang dalam proses pengerjaan (*in progress*) untuk efisiensi memori dan pemindaian proses yang lebih cepat.
+
+---
+
+## Tampilan Aplikasi
+
+![Ringkasan OptimiziPulse](screenshots/overview.png)
+
+| Emulator Boost | Fokus Jaringan |
+|---|---|
+| ![Emulator](screenshots/emulator.png) | ![Jaringan](screenshots/network.png) |
+| **Emulator** — Boost Prioritas, Uncap FPS & Cache Cleaner | **Fokus Jaringan** — All-In Internet 1 Aplikasi & Limit Upload |
+
+| Sistem & Timer | Diagnostik |
+|---|---|
+| ![Sistem](screenshots/system.png) | ![Diagnostik](screenshots/diagnostics.png) |
+| **Sistem** — Power Plan, Timer 0.5 ms & Cadangan Otomatis | **Diagnostik** — Info PC, SHA-256 & Log Aktivitas |
+
+| Pengaturan | Tentang Pengembang |
+|---|---|
+| ![Pengaturan](screenshots/settings.png) | ![Tentang](screenshots/about.png) |
+| **Pengaturan** — Preferensi, Bahasa `EN \| ID` & Data | **Tentang** — Portofolio JiwanDev & Tautan Resmi |
 
 ---
 
