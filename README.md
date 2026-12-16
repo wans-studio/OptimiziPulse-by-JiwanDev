@@ -29,9 +29,12 @@
 
 ---
 
-## Unduh Aplikasi
+## Unduh & Instal Aplikasi
 
-Unduh **1 file siap pakai** (`OptimiziPulse-v1.0.0-win-x64.exe`) pada tab **[Releases](https://github.com/wans-studio/OptimiziPulse-by-JiwanDev/releases)** di repositori ini — langsung klik & jalankan tanpa perlu ekstrak `.zip` atau instal `.NET 8 Runtime`.
+Unduh dari tab **[Releases](https://github.com/wans-studio/OptimiziPulse-by-JiwanDev/releases)** di repositori ini:
+
+- **Installer Windows (Direkomendasikan):** **`OptimiziPulse-Setup-v1.0.0.exe`** — sekali instal, otomatis membuat shortcut di **Desktop** & **Windows Start Menu**, sudah termasuk runtime mandiri (tidak perlu instal `.NET 8 Runtime`), serta mendukung *uninstall* bersih lewat **Apps & Features**.
+- **Opsi Portable (Tanpa Instal):** **`OptimiziPulse-v1.0.0-win-x64.exe`** *(jika tersedia di aset rilis)* — langsung klik-jalan tanpa proses instalasi.
 
 **Persyaratan Sistem:**
 - Windows 10 / Windows 11 (64-bit)
