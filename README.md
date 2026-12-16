@@ -15,7 +15,7 @@
 | Emulator Boost | Fokus Jaringan |
 |---|---|
 | ![Emulator](screenshots/emulator.png) | ![Jaringan](screenshots/network.png) |
-| **Emulator** — Boost Prioritas, Uncap FPS & Cache Cleaner | **Fokus Jaringan** — All-In Internet 1 Aplikasi & Limit Upload |
+| **Emulator** — Boost Prioritas, Uncap FPS & Cache Cleaner | **Fokus Jaringan** — Prioritas Hingga 5 Aplikasi & Auto-Limit |
 
 | Sistem & Timer | Diagnostik |
 |---|---|
@@ -60,9 +60,9 @@ Unduh dari tab **[Releases](https://github.com/wans-studio/OptimiziPulse-by-Jiwa
 - **Bersihkan Cache:** Menghapus folder `qmlcache` sementara tanpa menghapus game atau data akun.
 - **Cek Driver (Read-Only):** Memverifikasi versi, SHA-256, dan tanda tangan digital driver resmi emulator tanpa memodifikasi driver bawaan.
 
-### 3. Fokus Jaringan (`Network` — All-In Internet 1 Aplikasi)
-- **Fokus 1 Aplikasi (`DSCP 46`):** Memberi prioritas paket jaringan ke satu game atau aplikasi target (misalnya `HD-Player.exe`) lewat Windows QoS `ActiveStore`.
-- **Batas Kecepatan Latar Belakang:** Membatasi kecepatan upload aplikasi lain (`64 kbps` – `10 Mbps` dengan preset `128k`, `512k`, `1M`, `2M`, `5M`). Proses inti sistem Windows otomatis dilindungi, dan aplikasi tertentu (seperti Discord) dapat dikecualikan.
+### 3. Fokus Jaringan (`Network` — Prioritas Hingga 5 Aplikasi)
+- **Fokus Hingga 5 Aplikasi (`DSCP 46`):** Memberi prioritas paket jaringan hingga **5 game/aplikasi sekaligus** (misalnya `HD-Player.exe`, Discord, OBS, dll.) lewat Windows QoS `ActiveStore`.
+- **Batas Kecepatan Latar Belakang + Auto-Update:** Membatasi kecepatan upload aplikasi lain (`64 kbps` – `10 Mbps` dengan preset `128k`, `512k`, `1M`, `2M`, `5M`). Saat Fokus Jaringan aktif, menggeser slider atau memilih preset otomatis memperbarui aturan QoS tanpa klik ulang. Proses inti sistem Windows otomatis dilindungi, dan aplikasi tertentu dapat dikecualikan.
 - **Pulihkan Instan:** Satu klik `Pulihkan semua` menghapus seluruh aturan pembatasan QoS.
 
 ### 4. Sistem (`System Tuning`)
