@@ -70,7 +70,12 @@ Unduh dari tab **[Releases](https://github.com/wans-studio/OptimiziPulse-by-Jiwa
 - **Timer Respons (`NtSetTimerResolution`):** Mengatur resolusi timer Windows (`0.5 – 2.0 ms`) selama aplikasi berjalan dan otomatis reset saat aplikasi ditutup.
 - **Mode Gaming Windows:** Menonaktifkan perekaman latar Game Bar / DVR dan mengaktifkan Windows Game Mode (`HKCU`) dengan cadangan otomatis yang bisa dikembalikan kapan saja.
 
-### 5. Diagnostik, Pengaturan, Bahasa `EN | ID` & Panduan
+### 5. Visual (`Live Low-End GPU Color Filter`)
+- **Filter Warna GPU DWM (0% Beban FPS):** Mengubah warna **MSI App Player 5** & **BlueStacks 5** secara langsung lewat matriks warna GPU 5×5 Windows (`Magnification.dll`) tanpa injeksi DLL berat — ramah PC *low-end*.
+- **6 Slider Live & 4 Preset:** Atur `Brightness`, `Contrast`, `Vibrance / Saturation`, `Warmth`, `HDR Clarity`, dan `Shadow Lift`, atau pilih preset siap pakai (`Vivid (Low-End)`, `Competitive`, `Cinema`, `Clean`).
+- **Mode Fokus Emulator:** Opsi *Hanya saat emulator fokus* agar filter otomatis aktif saat MSI App Player / BlueStacks dibuka dan otomatis kembali normal saat `Alt+Tab` atau saat aplikasi ditutup.
+
+### 6. Diagnostik, Pengaturan, Bahasa `EN | ID` & Panduan
 - **Bahasa Ganda Live (`EN | ID`):** Beralih antara Bahasa Inggris dan Bahasa Indonesia secara instan tanpa restart.
 - **Diagnostik:** Spesifikasi perangkat, verifikasi integritas SHA-256, pemindaian proses read-only, log aktivitas harian, dan salin laporan.
 - **Tab `Tentang` & `Panduan`:** Informasi portofolio pengembang dan panduan lengkap langkah demi langkah untuk pemula.
